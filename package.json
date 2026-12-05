@@ -1,0 +1,7 @@
+{
+  "name": "golden-nights",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Team year-end awards: nominate, vote anonymously, dramatic reveal, printable certificates.",
+  "engines": { "node": ">=18" }
+}
